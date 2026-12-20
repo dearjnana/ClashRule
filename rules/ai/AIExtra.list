@@ -1,0 +1,11 @@
+# 海外 AI 补充：NotebookLM、Gemini、Copilot 等。中转站、国内模型请分别维护在 services/AITransit 和 ChinaAI。
+DOMAIN-SUFFIX,claudeusercontent.net
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,geminiweb-pa.clients.google.com
+DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com
+DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
