@@ -6,6 +6,7 @@ DOMAIN-SUFFIX,ip6-localhost
 DOMAIN-SUFFIX,ip6-loopback
 DOMAIN-SUFFIX,internal
 DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,home.arpa
 DOMAIN-SUFFIX,local
 DOMAIN-SUFFIX,localhost
 IP-CIDR,0.0.0.0/8,no-resolve

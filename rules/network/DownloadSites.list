@@ -1,0 +1,19 @@
+# 系统更新、软件分发与网盘下载。优先于厂商通用域名；不按端口推断下载。
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,delivery.mp.microsoft.com
+DOMAIN-SUFFIX,download.microsoft.com
+DOMAIN-SUFFIX,software-download.microsoft.com
+DOMAIN-SUFFIX,swcdn.apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,download.apple.com
+DOMAIN-SUFFIX,download.jetbrains.com
+DOMAIN-SUFFIX,download.mozilla.org
+DOMAIN-SUFFIX,dl.google.com
+DOMAIN-SUFFIX,dl.google.cn
+DOMAIN-SUFFIX,download.visualstudio.microsoft.com
+DOMAIN-SUFFIX,download.nvidia.com
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,sandai.net
+DOMAIN-SUFFIX,pan.baidu.com
+DOMAIN-SUFFIX,weiyun.com
